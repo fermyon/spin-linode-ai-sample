@@ -1,3 +1,5 @@
 .spin-aka/
+.spin-aka-*/
 .spin/
 prod.env
+Makefile
