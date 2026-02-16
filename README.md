@@ -42,6 +42,10 @@ export SPIN_VARIABLE_OLLAMA_MODEL="mistral"
 spin up
 ```
 
+## Deploying to Akamai Functions
+
+Use `spin aka deploy --variable ollama_base_url=<your_base_url> --variable ollama_model=<your_model>` for deploying the application to your Akamai Functions account
+
 ## Direct API invocation
 
 The API endpoints could also be invoked directly, see the following `curl` command:
