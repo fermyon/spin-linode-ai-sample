@@ -1,6 +1,6 @@
-# AI Inferencing powered by Spin & Linode
+# AI Inferencing powered by Spin, Akamai Functions & Linode
 
-This repository contains an example application to illustrate how one could perform AI inferencing using different LLMs supported by [Ollama](https://ollama.com/). For the sake of this application, Mistral 7B has been deployed to a Linode with dedicated GPU (NVIDIA RTX 4000 Ada). 
+This repository contains an example application to illustrate how one could perform AI inferencing using different LLMs supported by [Ollama](https://ollama.com/). For the sake of this application, Mistral 7B has been deployed to a Linode with dedicated GPU (NVIDIA RTX 4000 Ada or newer). 
 
 ## AI Inferencing Use Case
 
@@ -8,11 +8,11 @@ This application is designed to generate personalized product descriptions to dr
 
 ## The Spin Application
 
-The [Spin](https://github.com/fermyon/spin) application consists of two major components (`frontend` and `api`). The `frontend` component serves a [Vue.js](https://vuejs.org/) Single Page Application (SPA) at application root (`/`), which users could use to perform AI inferencing. The `api` component is implemented using TypeScript and exposes the `/api/personalize-with-streaming` and `api/personalize` endpoints, which responds to incoming `POST` requests from the SPA. (Cross Origin requests are not supported as part of this demo).
+The [Spin](https://github.com/spinframework/spin) application consists of two major components (`frontend` and `api`). The `frontend` component serves a [Vue.js](https://vuejs.org/) Single Page Application (SPA) at application root (`/`), which users could use to perform AI inferencing. The `api` component is implemented using TypeScript and exposes the `/api/personalize-with-streaming` and `api/personalize` endpoints, which responds to incoming `POST` requests from the SPA. (Cross Origin requests are not supported as part of this demo).
 
 To compile the application on your machine, you must have the following tools installed:
 
-- [Spin](https://developer.fermyon.com/spin) CLI (version `3.2.0` or later)
+- [Spin](https://spinframework.dev) CLI (version `3.2.0` or later)
 - [Node.js](https://nodejs.org) (version `22` or later)
 
 ### Compiling the Spin Application
