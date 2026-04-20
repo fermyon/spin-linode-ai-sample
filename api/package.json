@@ -19,7 +19,7 @@
   },
   "dependencies": {
     "@bytecodealliance/preview2-shim": "^0.17.4",
-    "@langchain/core": "^0.3.40",
+    "@langchain/core": "^0.3.80",
     "@langchain/ollama": "0.1.5",
     "@spinframework/build-tools": "^1.0.1",
     "@spinframework/spin-variables": "^1.0.0",
